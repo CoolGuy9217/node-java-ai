@@ -42,10 +42,10 @@ async function exportItems(db, param) {
           "movie": record[index].movie,
           "franchise": record[index].franchise,
           "clip": record[index].clip,
-          "domestic": record[index].domestic,
-          "international": record[index].international,
-          "worldwide": record[index].worldwide,
-          "budget": record[index].budget,
+          "domestic": parseInt(record[index].domestic),
+          "international": parseInt(record[index].international),
+          "worldwide": parseInt(record[index].worldwide),
+          "budget": parseInt(record[index].budget),
           "runningTime": record[index].runningTime,
         }
       );

@@ -81,13 +81,13 @@ async function executeImport() {
   let endpoint = arg.substring(11, arg.length);
   let file = dataConfig + endpoint + '.json';
   console.log('- Reading JSON Config File -> ' + '{ ' + file + ' }');
-  fs.readFile(file, 'utf8', function (err, records) {
+  fs.readFile(file, 'utf8', function (err, record) {
     if (err) {
       console.log('- Error on executeImport -> ');
       console.log('- Error Message { ' + err + ' }');
       return false;
     } else {
-      let param = JSON.parse(records);
+      let param = JSON.parse(record);
       importItems(param)
         .then((res) => {
           console.log('- Import finished -> { ' + param.caption + ' }');

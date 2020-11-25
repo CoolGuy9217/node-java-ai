@@ -42,13 +42,13 @@ async function executeExport() {
     const endpoint = arg.substring(11, arg.length);
     const file = dataConfig + endpoint + '.json';
     console.log('- Reading JSON Config File -> ' + '{ ' + file + ' }');
-    fs.readFile(file, 'utf8', function (err, records) {
+    fs.readFile(file, 'utf8', function (err, record) {
       if (err) {
         console.log('- Error on executeExport -> ');
         console.log('- Error Message { ' + err + ' }');
         return false;
       } else {
-        const param = JSON.parse(records);
+        const param = JSON.parse(record);
         exportItems(param)
           .then((res) => {
             console.log('- Export finished -> { ' + param.caption + ' }');

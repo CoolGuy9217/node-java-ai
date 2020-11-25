@@ -28,7 +28,7 @@
     "dbPassword": "Trustno1",
     "dbMax": 30,
     "formatDateUtc": "YYYY-MM-DDTHH12:MI:SSZ",
-    "formatDate": "MM/DD/YYYY",
+    "formatDate": "YYYY-MM-DD",
     "formatTime": "HH24:MI:SS",
     "dataExport": "./data/export/",
     "dataImport": "./data/import/",

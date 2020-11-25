@@ -10,10 +10,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "180202163",
-        "international": "339109802",
-        "worldwide": "519311965",
-        "budget": "130000000",
+        "domestic": 180202163,
+        "international": 339109802,
+        "worldwide": 519311965,
+        "budget": 130000000,
         "runningTime": "01:57:00"
     },
     {
@@ -27,10 +27,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -44,10 +44,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -61,10 +61,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -78,10 +78,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -95,10 +95,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -112,10 +112,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -129,10 +129,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -146,10 +146,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -163,10 +163,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -180,10 +180,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -214,10 +214,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -231,10 +231,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -248,10 +248,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": "02:06:00"
     },
     {
@@ -265,10 +265,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -282,10 +282,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -299,10 +299,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -316,10 +316,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -333,10 +333,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -350,10 +350,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -367,10 +367,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -384,10 +384,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     },
     {
@@ -401,10 +401,10 @@
         "movie": true,
         "franchise": true,
         "clip": false,
-        "domestic": "319034126",
-        "international": "266762121",
-        "worldwide": "585796247",
-        "budget": "140000000",
+        "domestic": 319034126,
+        "international": 266762121,
+        "worldwide": 585796247,
+        "budget": 140000000,
         "runningTime": null
     }
 ]
