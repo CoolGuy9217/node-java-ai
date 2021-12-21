@@ -3,7 +3,7 @@
   "endpoint": "trailers",
   "caption": "Trailers",
   "file": "trailers.json",
-  "key": "name",
-  "data": "name",
-  "name": "name"
+  "key": "code",
+  "data": "code",
+  "name": "code"
 }
