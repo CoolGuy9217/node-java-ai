@@ -24,27 +24,22 @@ import { inject } from '@angular/core';
 export class AppComponent {
   title = 'angular-modal';
   dataModal: any;
-  
+
   private modalService = inject(ModalService);
 
-  constructor(
-    // private modalService: ModalService
-    ) {
+  constructor() {
     const dataModal = {
-      name: '1111',
-      description: '2222',
+      name: 'name 1111',
+      description: 'description 2222',
     }
     this.dataModal = dataModal;
   }
 
-
   openModal() {
     this.modalService.open(this.dataModal);
-    // this.modalService.open('modalForm', this.dataModal);
     this.modalService.sendData()
       .subscribe(
         data => {
-          console.log('00000000001:openModal:' + JSON.stringify(data))
           this.dataModal = {
             name: data['name'],
             description: data['description'],

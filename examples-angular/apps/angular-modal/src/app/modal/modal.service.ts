@@ -2,7 +2,6 @@ import { Observable } from 'rxjs';
 import { Subject } from 'rxjs';
 import { Injectable } from "@angular/core";
 
-// eslint-disable-next-line
 declare const bootstrap: any;
 
 @Injectable()
