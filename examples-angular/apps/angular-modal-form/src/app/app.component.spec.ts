@@ -12,9 +12,9 @@ describe('AppComponent', () => {
     }).compileComponents();
   });
 
-  it(`should have as title 'angular-modal'`, () => {
+  it(`should have as title 'angular-modal-form'`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('angular-modal');
+    expect(app.title).toEqual('angular-modal-form');
   });
 });
