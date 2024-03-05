@@ -13,7 +13,7 @@
         "outputPath": "dist/apps/node-starter",
         "format": ["cjs"],
         "bundle": false,
-        "main": "apps/node-starter/src/main.js",
+        "main": "apps/node-starter/src/app.js",
         "tsConfig": "apps/node-starter/tsconfig.app.json",
         "assets": ["apps/node-starter/src/assets"],
         "generatePackageJson": true,
