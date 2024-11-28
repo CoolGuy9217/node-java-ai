@@ -1,14 +1,14 @@
 'use strict';
 
 class ContinentRepository {
-  constructor(db) {
-    this.db = db;
+  constructor(dbClient) {
+    this.dbClient = dbClient;
   }
 
   async getItems(query = {}) {
     try {
       const sql = 'SELECT * FROM CONTINENT';
-      const items = await this.db.any(sql, query);
+      const items = await this.dbClient.any(sql, query);
 
       return items;
     } catch (error) {
