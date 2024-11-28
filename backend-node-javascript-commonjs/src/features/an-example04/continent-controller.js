@@ -5,7 +5,7 @@ class ContinentController {
     this.getItems = this.getItems.bind(this);
   }
 
-  getItems(req, res, next) {
+  async getItems(req, res, next) {
     try {
       const items = [
         { name: 'continent0001' },
