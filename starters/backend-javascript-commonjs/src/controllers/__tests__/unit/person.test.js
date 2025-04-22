@@ -1,8 +1,8 @@
 'use strict';
 
-const getPersons = require('../../person');
+const getItems = require('../../person');
 
-test('getPersons renvoie un JSON de 7 personnes', () => {
+test('getItems renvoie un JSON de 7 personnes', () => {
   // Arrange
   const req = {};
   const res = {
@@ -10,7 +10,7 @@ test('getPersons renvoie un JSON de 7 personnes', () => {
   };
 
   // Act
-  getPersons(req, res);
+  getItems(req, res);
 
   // Assert
   expect(res.json).toHaveBeenCalledTimes(1);
