@@ -45,7 +45,8 @@ Executer
 http://localhost:8080/backend-java21-maven/
 
 
-
+# Tests
+mvn clean test
 
 
 # Commandes maven
